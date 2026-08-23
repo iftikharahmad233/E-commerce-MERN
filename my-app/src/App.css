@@ -1,0 +1,1204 @@
+/* =====================================================
+   GLOBAL RESET
+===================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #f5f7fb;
+
+  color: #111827;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+  width: 100%;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 35px;
+
+  background: #111827;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+  width: 50px;
+  height: 50px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 2px solid #ffffff;
+
+  background: #ffffff;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.08);
+
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+}
+
+
+/* =====================================================
+   NAVIGATION UL
+===================================================== */
+
+.nav-ul {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 8px;
+
+  list-style: none;
+
+  margin-left: auto;
+
+  padding: 0;
+}
+
+
+/* =====================================================
+   NAVIGATION LI
+===================================================== */
+
+.nav-ul li {
+  list-style: none;
+}
+
+
+/* =====================================================
+   NAVIGATION LINKS
+===================================================== */
+
+.nav-ul li a {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 42px;
+
+  padding: 10px 16px;
+
+  color: #d1d5db;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 500;
+
+  border-radius: 8px;
+
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+
+/* =====================================================
+   LINK HOVER
+===================================================== */
+
+.nav-ul li a:hover {
+  color: #ffffff;
+
+  background: #2563eb;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+
+
+/* =====================================================
+   LOGOUT BUTTON
+===================================================== */
+
+.nav-ul li:last-child a {
+  background: #ef4444;
+
+  color: #ffffff;
+
+  margin-left: 5px;
+}
+
+.nav-ul li:last-child a:hover {
+  background: #dc2626;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(239, 68, 68, 0.3);
+}
+
+
+/* =====================================================
+   PROFILE
+===================================================== */
+
+.nav-ul li:nth-last-child(2) a:hover {
+  background: #2563eb;
+}
+
+
+/* =====================================================
+   SIGN UP
+===================================================== */
+
+.nav-ul li a[href="/signup"] {
+  color: #d1d5db;
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.profile-page {
+  min-height: calc(100vh - 72px);
+
+  padding: 50px;
+
+  background: #f5f7fb;
+}
+
+.profile-page h1 {
+  color: #111827;
+
+  font-size: 36px;
+
+  margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+  width: 100%;
+
+  background: #111827;
+
+  color: #d1d5db;
+
+  margin-top: 60px;
+}
+
+.footer-container {
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 60px 30px 45px;
+
+  display: grid;
+
+  grid-template-columns: 2fr 1fr 1.5fr 2fr;
+
+  gap: 40px;
+}
+
+.footer-section {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.footer-brand h2 {
+  color: #ffffff;
+
+  font-size: 28px;
+
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  max-width: 300px;
+
+  line-height: 1.7;
+
+  font-size: 14px;
+
+  color: #9ca3af;
+}
+
+.footer-section h3 {
+  color: #ffffff;
+
+  font-size: 18px;
+
+  margin-bottom: 20px;
+}
+
+.footer-section a {
+  width: fit-content;
+
+  color: #9ca3af;
+
+  text-decoration: none;
+
+  margin-bottom: 12px;
+
+  font-size: 14px;
+
+  transition: 0.3s ease;
+}
+
+.footer-section a:hover {
+  color: #ffffff;
+
+  transform: translateX(5px);
+}
+
+.footer-section p {
+  font-size: 14px;
+
+  margin-bottom: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   SOCIAL ICONS
+===================================================== */
+
+.social-icons {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 20px;
+}
+
+.social-icons a {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #1f2937;
+
+  color: #ffffff;
+
+  border-radius: 50%;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #2563eb;
+
+  transform: translateY(-4px);
+}
+
+
+/* =====================================================
+   NEWSLETTER
+===================================================== */
+
+.newsletter {
+  display: flex;
+
+  width: 100%;
+
+  max-width: 350px;
+
+  margin-top: 15px;
+}
+
+.newsletter input {
+  flex: 1;
+
+  padding: 12px;
+
+  border: none;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  border-radius: 6px 0 0 6px;
+}
+
+.newsletter button {
+  border: none;
+
+  padding: 12px 16px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  border-radius: 0 6px 6px 0;
+
+  transition: 0.3s ease;
+}
+
+.newsletter button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =====================================================
+   FOOTER BOTTOM
+===================================================== */
+
+.footer-bottom {
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 20px 30px;
+
+  border-top: 1px solid #374151;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  font-size: 13px;
+}
+
+.footer-bottom p {
+  color: #9ca3af;
+}
+
+.footer-bottom-links {
+  display: flex;
+
+  gap: 25px;
+}
+
+.footer-bottom-links a {
+  color: #9ca3af;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   SIGNUP / LOGIN PAGE
+===================================================== */
+
+.signup-page {
+  min-height: calc(100vh - 72px);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 40px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #f8fafc,
+    #eef2ff
+  );
+}
+
+
+/* =====================================================
+   LOGIN / SIGNUP CARD
+===================================================== */
+
+.register {
+  width: 100%;
+
+  max-width: 450px;
+
+  padding: 40px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08),
+    0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =====================================================
+   FORM HEADER
+===================================================== */
+
+.register-header {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+.register-header h1 {
+  color: #111827;
+
+  font-size: 30px;
+
+  margin-bottom: 8px;
+}
+
+.register-header p {
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+
+/* =====================================================
+   FORM GROUP
+===================================================== */
+
+.form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  color: #374151;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin-bottom: 7px;
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.inputBox {
+  width: 100%;
+
+  height: 48px;
+
+  padding: 0 14px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  color: #111827;
+
+  background: #ffffff;
+
+  transition: 0.3s ease;
+}
+
+.inputBox::placeholder {
+  color: #9ca3af;
+}
+
+.inputBox:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.appButton {
+  width: 100%;
+
+  height: 48px;
+
+  margin-top: 8px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.appButton:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+.appButton:active {
+  transform: translateY(0);
+}
+
+
+/* =====================================================
+   LOGIN TEXT
+===================================================== */
+
+.login-text {
+  text-align: center;
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+  margin-top: 22px;
+}
+
+.login-text a {
+  color: #2563eb;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  margin-left: 4px;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .nav-ul {
+    gap: 3px;
+  }
+
+  .nav-ul li a {
+    padding: 9px 11px;
+
+    font-size: 14px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .navbar {
+    height: auto;
+
+    min-height: 72px;
+
+    padding: 12px 15px;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+  }
+
+  .logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .nav-ul {
+    width: 100%;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    margin-left: 0;
+  }
+
+  .nav-ul li {
+    width: 100%;
+  }
+
+  .nav-ul li a {
+    width: 100%;
+
+    text-align: center;
+  }
+
+  .nav-ul li:last-child a {
+    margin-left: 0;
+  }
+
+
+  /* Footer */
+
+  .footer-container {
+    grid-template-columns: 1fr;
+
+    padding: 40px 25px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+
+    gap: 15px;
+
+    text-align: center;
+  }
+
+  .footer-bottom-links {
+    flex-direction: column;
+
+    gap: 8px;
+  }
+
+
+  /* Signup */
+
+  .signup-page {
+    padding: 25px 15px;
+  }
+
+  .register {
+    padding: 30px 22px;
+  }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+  .logo {
+    width: 44px;
+    height: 44px;
+  }
+
+  .register {
+    padding: 25px 18px;
+  }
+
+  .register-header h1 {
+    font-size: 25px;
+  }
+
+  .inputBox,
+  .appButton {
+    height: 46px;
+  }
+}
+
+
+/* Add Product CSS */
+/* Main Container */
+.add-product-container {
+  width: 400px;
+  margin: 80px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 30px;
+  font-size: 30px;
+  color: #222;
+  font-weight: 700;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  background: #f9f9f9;
+}
+
+/* Input Focus */
+input:focus {
+  border-color: #1976d2;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #1976d2;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button Hover */
+button:hover {
+  background: #125ca8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(25, 118, 210, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  div {
+    width: 85%;
+    margin: 40px auto;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
+/* Invalid Input Message */
+.invalid-input {
+  display: block;
+  color: #dc3545;
+  background-color: #fff0f0;
+  border-left: 3px solid #dc3545;
+  padding: 8px 10px;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ================================
+   PRODUCT LIST CONTAINER
+================================ */
+
+.product-list {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 30px;
+
+  background: #ffffff;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  font-family: Arial, sans-serif;
+}
+
+
+/* ================================
+   HEADING
+================================ */
+
+.product-list h3 {
+  text-align: center;
+  font-size: 30px;
+  margin: 0 0 30px;
+
+  color: #222;
+  font-weight: 700;
+}
+
+
+/* ================================
+   ROW
+================================ */
+
+.product-list ul {
+  display: grid;
+
+  grid-template-columns: 80px 2fr 1fr 1.5fr 190px;
+
+  align-items: center;
+
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.product-list > ul:first-of-type {
+  background: #1976d2;
+
+  color: white;
+
+  border-radius: 8px;
+
+  border: none;
+
+  font-weight: 600;
+
+  box-shadow: 0 4px 10px rgba(25, 118, 210, 0.2);
+}
+
+
+/* ================================
+   LIST ITEMS
+================================ */
+
+.product-list li {
+  padding: 16px 15px;
+
+  font-size: 16px;
+
+  color: #444;
+}
+
+
+/* ================================
+   PRODUCT ROW
+================================ */
+
+.product-list > ul:not(:first-of-type) {
+  background: #fff;
+
+  transition: all 0.3s ease;
+}
+
+
+/* ================================
+   HOVER
+================================ */
+
+.product-list > ul:not(:first-of-type):hover {
+  background: #f5f9ff;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+
+/* ================================
+   SERIAL NUMBER
+================================ */
+
+.product-list > ul:not(:first-of-type) li:first-child {
+  font-weight: 600;
+
+  color: #777;
+}
+
+
+/* ================================
+   PRODUCT NAME
+================================ */
+
+.product-list > ul:not(:first-of-type) li:nth-child(2) {
+  font-weight: 600;
+
+  color: #333;
+}
+
+
+/* ================================
+   PRICE
+================================ */
+
+.product-list > ul:not(:first-of-type) li:nth-child(3) {
+  color: #198754;
+
+  font-weight: 700;
+}
+
+
+/* ================================
+   CATEGORY
+================================ */
+
+.product-list > ul:not(:first-of-type) li:nth-child(4) {
+  color: #555;
+}
+
+
+/* ================================
+   ACTION COLUMN
+================================ */
+
+.product-list > ul li:last-child {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+/* ================================
+   DELETE BUTTON
+================================ */
+
+.product-list button {
+  background: #dc3545;
+
+  color: white;
+
+  border: none;
+
+  padding: 9px 15px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+
+/* DELETE HOVER */
+
+.product-list button:hover {
+  background: #b02a37;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(220, 53, 69, 0.3);
+}
+
+
+/* DELETE CLICK */
+
+.product-list button:active {
+  transform: scale(0.95);
+}
+
+
+/* ================================
+   UPDATE LINK
+================================ */
+
+.product-list a {
+  display: inline-block;
+
+  background: #198754;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 9px 15px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+/* UPDATE HOVER */
+
+.product-list a:hover {
+  background: #146c43;
+
+  color: white;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(25, 135, 84, 0.3);
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 768px) {
+
+  .product-list {
+    width: 95%;
+
+    padding: 20px;
+
+    margin: 30px auto;
+  }
+
+  .product-list h3 {
+    font-size: 24px;
+  }
+
+  .product-list ul {
+    grid-template-columns:
+      50px
+      1.5fr
+      1fr
+      1fr
+      180px;
+  }
+
+  .product-list li {
+    padding: 12px 8px;
+
+    font-size: 14px;
+  }
+
+  .product-list button,
+  .product-list a {
+    padding: 7px 10px;
+
+    font-size: 12px;
+  }
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 500px) {
+
+  .product-list {
+    width: 96%;
+
+    padding: 10px;
+
+    margin: 20px auto;
+
+    overflow-x: auto;
+  }
+
+  .product-list h3 {
+    font-size: 21px;
+
+    margin-bottom: 20px;
+  }
+
+  .product-list ul {
+    min-width: 650px;
+
+    grid-template-columns:
+      50px
+      1.5fr
+      100px
+      120px
+      180px;
+  }
+
+  .product-list li {
+    padding: 10px 7px;
+
+    font-size: 13px;
+  }
+
+  .product-list button,
+  .product-list a {
+    padding: 6px 9px;
+
+    font-size: 11px;
+  }
+}
